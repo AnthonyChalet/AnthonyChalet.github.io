@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anthony Chalet — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">AC</div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg-text" aria-hidden="true">AC</div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Information Technology & Informatics</p>
+      <h1 class="hero__name reveal">Anthony<br /><em>Chalet</em></h1>
+      <p class="hero__tagline reveal">Bridging technology, data, and people — <br/>one system at a time.</p>
+      <div class="hero__cta reveal">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__left">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">Curious mind.<br />Analytical thinker.</h2>
+        </div>
+        <div class="about__right">
+          <p class="about__bio">
+            I'm a second-year student at <strong>Rutgers University–Newark</strong>, pursuing a Bachelor of Arts in Information Technology and Informatics (expected May 2027). My academic focus spans cybersecurity, database management, and systems design — fields where technology and human impact intersect.
+          </p>
+          <p class="about__bio">
+            Beyond the classroom, I've built hands-on experience through customer operations, IT support, and collaborative academic projects — always looking for patterns, problems to solve, and better ways to get things done.
+          </p>
+          <div class="about__meta">
+            <div class="about__meta-item">
+              <span class="about__meta-label">Location</span>
+              <span class="about__meta-value">Newark, NJ</span>
+            </div>
+            <div class="about__meta-item">
+              <span class="about__meta-label">Degree</span>
+              <span class="about__meta-value">B.A. IT & Informatics</span>
+            </div>
+            <div class="about__meta-item">
+              <span class="about__meta-label">Graduation</span>
+              <span class="about__meta-value">May 2027</span>
+            </div>
+            <div class="about__meta-item">
+              <span class="about__meta-label">Email</span>
+              <span class="about__meta-value"><a href="mailto:acc289@scarletmail.rutgers.edu">acc289@scarletmail.rutgers.edu</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <span class="section-label">Experience</span>
+      <h2 class="section-title">Where I've Been</h2>
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__date">Sep 2020 – Present</div>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Customer Service Associate</h3>
+            <p class="timeline__org">The Pit Restaurant</p>
+            <ul class="timeline__list">
+              <li>Managed all order channels — app, phone, and walk-in — delivering exceptional customer service at every touchpoint</li>
+              <li>Operated and maintained the POS system; provided on-site IT support</li>
+              <li>Collaborated with team members to streamline operations and uphold quality standards</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__date">Feb 2022 – Jun 2023</div>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Scholar — Math Honor Society</h3>
+            <p class="timeline__org">Don Bosco Preparatory High School, Ramsey NJ</p>
+            <ul class="timeline__list">
+              <li>Led weekly tutoring sessions in algebra, calculus, and statistics for underclassmen</li>
+              <li>Recognized for academic excellence in honors-level mathematics, achieving distinction in calculus and mathematical modeling</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__date">Sep 2023 – Present</div>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Member — MIS Association & Accounting Society</h3>
+            <p class="timeline__org">Rutgers University–Newark</p>
+            <ul class="timeline__list">
+              <li>Participated in workshops covering data management, cybersecurity, and emerging technologies</li>
+              <li>Engaged in networking events and discussions on financial reporting, auditing, and industry trends</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <span class="section-label">Notable Projects</span>
+      <h2 class="section-title">Things I've Built &amp; Explored</h2>
+      <div class="projects__grid">
+
+        <div class="project-card">
+          <div class="project-card__number">01</div>
+          <div class="project-card__icon">📊</div>
+          <h3 class="project-card__title">Data Analytics</h3>
+          <p class="project-card__desc">Collaborated with peers to analyze business data using Excel and SQL, identifying trends and surfacing insights to support decision-making.</p>
+          <div class="project-card__tags">
+            <span>SQL</span><span>Excel</span><span>Analytics</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__number">02</div>
+          <div class="project-card__icon">📈</div>
+          <h3 class="project-card__title">Financial Statement Analysis</h3>
+          <p class="project-card__desc">Conducted in-depth analysis of real-world financial statements, assessing company performance through key financial ratios.</p>
+          <div class="project-card__tags">
+            <span>Finance</span><span>Excel</span><span>Reporting</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__number">03</div>
+          <div class="project-card__icon">📐</div>
+          <h3 class="project-card__title">Mathematical Modeling</h3>
+          <p class="project-card__desc">Worked in a team to develop real-world problem-solving models, applying calculus and statistics to optimize outcomes.</p>
+          <div class="project-card__tags">
+            <span>Calculus</span><span>Statistics</span><span>Modeling</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__number">04</div>
+          <div class="project-card__icon">🔐</div>
+          <h3 class="project-card__title">Cybersecurity Awareness Initiative</h3>
+          <p class="project-card__desc">Researched and presented on emerging cybersecurity threats, mapping preventative and detective controls using the NIST framework.</p>
+          <div class="project-card__tags">
+            <span>NIST</span><span>Cybersecurity</span><span>Research</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <span class="section-label">Skills</span>
+      <h2 class="section-title">What I Work With</h2>
+      <div class="skills__grid">
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Programming</h3>
+          <div class="skill-group__items">
+            <div class="skill-pill">JavaScript <span class="skill-level">Intermediate</span></div>
+            <div class="skill-pill">Java <span class="skill-level">Intermediate</span></div>
+            <div class="skill-pill">Python <span class="skill-level">Intermediate</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Data & Databases</h3>
+          <div class="skill-group__items">
+            <div class="skill-pill">SQL</div>
+            <div class="skill-pill">Microsoft Access</div>
+            <div class="skill-pill">Excel</div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Tools & Software</h3>
+          <div class="skill-group__items">
+            <div class="skill-pill">Microsoft Office Suite</div>
+            <div class="skill-pill">POS Systems</div>
+            <div class="skill-pill">IT Support</div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Domains</h3>
+          <div class="skill-group__items">
+            <div class="skill-pill">Cybersecurity</div>
+            <div class="skill-pill">Network Applications</div>
+            <div class="skill-pill">Systems Analysis</div>
+            <div class="skill-pill">Database Management</div>
+            <div class="skill-pill">Financial Analysis</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="contact__sub">I'm always open to new opportunities, collaborations, or just a good conversation about tech.</p>
+        <div class="contact__links">
+          <a href="mailto:acc289@scarletmail.rutgers.edu" class="contact__link">
+            <span class="contact__link-icon">✉</span>
+            <span>acc289@scarletmail.rutgers.edu</span>
+          </a>
+          <a href="tel:9739851305" class="contact__link">
+            <span class="contact__link-icon">☎</span>
+            <span>(973) 985-1305</span>
+          </a>
+          <a href="https://linkedin.com/in/anthonychalet" target="_blank" rel="noopener" class="contact__link">
+            <span class="contact__link-icon">in</span>
+            <span>linkedin.com/in/anthonychalet</span>
+          </a>
+        </div>
+        <a href="mailto:acc289@scarletmail.rutgers.edu" class="btn btn--primary contact__btn">Say Hello →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2024 Anthony Chalet. Designed with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
